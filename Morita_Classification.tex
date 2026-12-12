@@ -357,7 +357,11 @@ These rows exhaust the simples of $\mathcal E$ by dominance. Put $y=\FPdim(a)=\F
 \]
 Since $y\ge1$, the first row holds and $y=\phi$. Since $L_1,L_2$ are self-dual and $\FPdim w=\phi^3$, their respective summands $a,b$ of dimension $\phi$ are self-dual. Their squares are $1+a,1+b$, by the same reciprocity argument as in the rank-24 calculation. The category $\mathcal E$ is pseudo-unitary. Indeed, the dual of the dominant $F$ embeds the category of endofunctors of the regular $\mathcal E$-module into the dual of $\mathcal C$ with respect to $\mathcal E$ \cite[Theorem~7.17.4]{EGNO}, which is pseudo-unitary by \cite[Remark~2.19]{Ostrik}. Hence $a,b$ generate positive Fibonacci subcategories. If they commuted, they would generate $\mathrm{Fib}\boxtimes\mathrm{Fib}$ by \cite[Corollary~1.7]{HL}. The FP dimension quotient would have norm $16/5$, contrary to \cite[Proposition~8.15]{ENO}. Hence they generate the rank-six type-$A_2$ Fibonacci category by the same corollary. This is all of $\mathcal E$ since the first row gives exactly six simples.
 
-Grossman's dual even category $\mathcal Q_2$ of the $2D2$ subfactor has precisely the same six dimensions \cite[\S4, before Lemma~4.4]{Grossman2D2}. The preceding Fibonacci-generator and index argument identifies it with the positive type-$A_2$ category as well. It has an indecomposable module category of rank two \cite[paragraph following Corollary~4.20]{Grossman2D2}. Pulling its action back along the dominant $F$ gives an indecomposable rank-two $\mathcal C$-module category. Indeed, a decomposition preserved by the free modules would be preserved by every simple summand of every free module, hence by all of $\mathcal E$. Theorem~\ref{thm:heckedual} now gives the required Morita equivalence with $\mathcal H$.
+Grossman's dual even category $\mathcal Q_2$ of the $2D2$ subfactor has precisely the same six dimensions \cite[\S4, before Lemma~4.4]{Grossman2D2}. For a simple $x$ of dimension $\phi$ in $\mathcal Q_2$, write $xx^*=1+y$.
+Then $y$ is self-dual and simple since $xx^*$ is self-dual and
+$\FPdim y=\phi^2-1=\phi<2$. Thus duality fixes one of the two
+simples of dimension $\phi$, hence both.
+The preceding argument now identifies $\mathcal Q_2$ with the positive type-$A_2$ category. It has an indecomposable module category of rank two \cite[\S4, following Corollary~4.20]{Grossman2D2}. Pulling its action back along the dominant $F$ gives an indecomposable rank-two $\mathcal C$-module category. Indeed, a decomposition preserved by the free modules would be preserved by every simple summand of every free module, hence by all of $\mathcal E$. Theorem~\ref{thm:heckedual} now gives the required Morita equivalence with $\mathcal H$.
 \end{proof}
 
 The test can also be stated entirely in the original fusion category. In this version, the object carries no prescribed half-braiding.
@@ -594,7 +598,7 @@ At module ranks $24,16,12,8$ every triple in Theorem~\ref{thm:based-list} admits
 \begin{proof}
 For a full standard parabolic $\mathcal P$, choose the shortest representatives $r$ for the cosets $rW_{\mathcal P}$ in $S_4$. Tensoring by $Y_r$ identifies the regular right $\mathcal P$-module with the full component on the simples $Y_{rw}$, $w\in W_{\mathcal P}$. Indeed $\ell(rw)=\ell(r)+\ell(w)$, so this module functor gives a bijection on simples. Thus $\mathcal H$ as a right $\mathcal P$-module is a sum of $[S_4:W_{\mathcal P}]$ copies of $\mathcal P$. For a connected separable algebra $B$ in $\mathcal P$, the induced module $\mathcal H_B\simeq\mathcal H\boxtimes_{\mathcal P}\mathcal P_B$ has rank $[S_4:W_{\mathcal P}]\operatorname{rank}(\mathcal P_B)$ and is indecomposable.
 
-Conversely, choose a minimum simple of a module category of any of the four ranks in question, with internal end $B$. At rank $24$ the unit internal end gives the regular module. At the other ranks all summands of $B$ lie in the indicated parabolic, or its image under the endpoint exchange. Fullness places its multiplication, unit, and bimodule splitting in that parabolic. Its module category is therefore induced. In type $A_2$ the two parabolics are copies of $\mathcal{TT}_3$. Grossman's classification gives exactly one indecomposable module at each of ranks two, four, and six, with the rank-four module coming from $2D2$ \cite[Lemma~4.18, Theorem~4.19 and Corollary~4.20]{Grossman2D2}. The unitary classification applies to complex separable algebras by \cite[Corollary~3.8]{CGGH}. The index of the parabolic is four, giving module ranks eight and sixteen. Inducing along the other adjacent pair gives the endpoint exchange. Its triple is different: the minimum internal ends have different support.
+Conversely, choose a minimum simple of a module category of any of the four ranks in question, with internal end $B$. At rank $24$ the unit internal end gives the regular module. At the other ranks all summands of $B$ lie in the indicated parabolic, or its image under the endpoint exchange. Fullness places its multiplication, unit, and bimodule splitting in that parabolic. Its module category is therefore induced. In type $A_2$ the two parabolics are copies of $\mathcal{TT}_3$. Grossman's classification gives exactly one indecomposable module at each of ranks two, four, and six, with the rank-four module coming from $2D2$ \cite[Theorems~4.18 and~4.19, Corollary~4.20]{Grossman2D2}. The unitary classification applies to complex separable algebras by \cite[Corollary~3.8]{CGGH}. The index of the parabolic is four, giving module ranks eight and sixteen. Inducing along the other adjacent pair gives the endpoint exchange. Its triple is different: the minimum internal ends have different support.
 
 For the endpoint parabolic $\mathcal P\simeq\mathrm{Fib}\boxtimes\mathrm{Fib}$ the index is six. In a rank-two $\mathcal P$-module each factor acts by the Fibonacci matching. Restricted to the first factor the smaller simple has unit internal end, so this restriction is the regular module. The second commuting action is a tensor functor from $\mathrm{Fib}$ to the endofunctors of the regular module compatible with the first action. The latter identify with right multiplication by $\mathrm{Fib}^{\mathrm{rev}}$. The nontrivial generator goes to the unique simple of dimension $\phi$, so this functor is a tensor equivalence. Such an equivalence exists by the Fibonacci braiding and is unique up to tensor isomorphism since $\operatorname{Aut}_{\otimes}(\mathrm{Fib})=1$ \cite[Lemma~8.3]{HL}. This is precisely the regular Fibonacci bimodule after identifying the opposite factor. The last column follows from $v\cdot v$ in Proposition~\ref{prop:heckemorita}.
 \end{proof}
@@ -882,7 +886,15 @@ Put $B=1\oplus X_5$ and $F_i=X_i\otimes B$. Their Gram matrix is the matrix for 
 \]
 Indeed the first three rows are orthonormal, and the norms and pairings of the next two rows leave the same new simple $d$. The final row has no $d$ summand and its residual squared norm after removing $2b+2c$ is two. Thus $a,b,c,d,e,f$ are six pairwise distinct simples and exhaust the module category. In the normalization $d_a=1$ one has $d_d=1$, $d_b=d_c=1+3\phi$ and $d_e+d_f=4$. The dimension formula $\sum d_i^2=D/\FPdim B=D/(4+6\phi)$ gives $d_e^2+d_f^2=8$, hence $d_e=d_f=2$.
 
-Write $\mathcal M_2$ for the Hecke module realizing the chosen even category and $\mathcal N$ for the transported Hecke module. The equation $\operatorname{rank}\operatorname{Fun}_{\mathcal H}(\mathcal N,\mathcal M_2)=2+2a+c=6$ leaves Hecke rank four or eight. In the latter case, Proposition~\ref{prop:parabolic-modules} gives $\mathcal N\simeq\mathcal H\boxtimes_{\mathcal P}\mathcal U$, where $\mathcal P\simeq\mathcal{TT}_3$ and $\mathcal U$ is its unique rank-two module. The restriction of $\mathcal M_2$ to $\mathcal P$ is indecomposable by its Fibonacci matching, so it is also equivalent to $\mathcal U$. Induction--restriction adjunction identifies this functor category with $\operatorname{Fun}_{\mathcal P}(\mathcal U,\mathcal U)$. Under precomposition with the induced $\mathcal P$-module endofunctors it is the regular module for the parabolic dual, which is again $\mathcal{TT}_3$ \cite[\S4, following Corollary~4.20]{Grossman2D2}. Induction of these endofunctors gives a unital tensor functor to the Hecke module dual, so their Frobenius--Perron dimensions are preserved. The positive dimension vector is therefore proportional to $(1,\phi,\phi,\phi^2,\phi^2,\phi^3)$. Its ratios are powers of $\phi$, whereas the computed vector contains both $1$ and $2$. This forces Hecke rank four.
+Let $\mathcal M_2$ realize the chosen even category and let $\mathcal N$ be the transported Hecke module.
+The six simples above correspond to module functors $F:\mathcal M_2\to\mathcal N$.
+Taking adjoints preserves their dimension ratios. Indeed, for positive module dimension
+vectors $u,v$ of $\mathcal M_2,\mathcal N$ and multiplicity matrices $A_F$,
+the numbers $v^{\mathsf t}A_Fu$ form a positive dimension vector for both
+composition actions, and $u^{\mathsf t}A_{F^*}v=v^{\mathsf t}A_Fu$ since
+$A_{F^*}=A_F^{\mathsf t}$.
+
+The equation $\operatorname{rank}\operatorname{Fun}_{\mathcal H}(\mathcal N,\mathcal M_2)=2+2a+c=6$ leaves Hecke rank four or eight. In the latter case, Proposition~\ref{prop:parabolic-modules} gives $\mathcal N\simeq\mathcal H\boxtimes_{\mathcal P}\mathcal U$, where $\mathcal P\simeq\mathcal{TT}_3$ and $\mathcal U$ is its unique rank-two module. The restriction of $\mathcal M_2$ to $\mathcal P$ is indecomposable by its Fibonacci matching, so it is also equivalent to $\mathcal U$. Induction--restriction adjunction identifies this functor category with $\operatorname{Fun}_{\mathcal P}(\mathcal U,\mathcal U)$. Under precomposition with the induced $\mathcal P$-module endofunctors it is the regular module for the parabolic dual, which is again $\mathcal{TT}_3$ \cite[\S4, following Corollary~4.20]{Grossman2D2}. Induction of these endofunctors gives a unital tensor functor to the Hecke module dual, so their Frobenius--Perron dimensions are preserved. The positive dimension vector is therefore proportional to $(1,\phi,\phi,\phi^2,\phi^2,\phi^3)$. Its ratios are powers of $\phi$, whereas the computed vector contains both $1$ and $2$. This forces Hecke rank four.
 \end{proof}
 
 \begin{theorem}\label{thm:rank-four-count}
@@ -913,7 +925,7 @@ internal-Hom Gram identity from Theorem~\ref{thm:exact-two} gives
  \sum_F\begin{pmatrix}a_F^2&a_Fb_F\\a_Fb_F&b_F^2\end{pmatrix}
  =\begin{pmatrix}42&66\\66&108\end{pmatrix}.
 \]
-Explicitly, the right side is the first $2\times2$ principal minor of
+Explicitly, the right side is the leading $2\times2$ principal submatrix of
 $\sum_{w\in S_4}(P^{\ell(w)})_{00}N_{w}$, with $N_w$ the product
 of the rank-four action matrices along any reduced word for $w$.
 The matrix of $F^*G$ on the two vertices is
@@ -922,8 +934,8 @@ even category is $2s_Fs_G$, and its unit multiplicity is $\delta_{FG}$.
 It follows that $2s_Fs_G-\delta_{FG}$ lies in the additive monoid
 generated by $1+3\phi,2+3\phi,3+6\phi,8+12\phi$.
 
-There are exactly fifteen multisets of six nonzero integer pairs
-satisfying the Gram identity. To reproduce the enumeration, take pairs
+Exactly fifteen multisets of six nonzero pairs of nonnegative integers
+satisfy the Gram identity. To reproduce the enumeration, take pairs
 in lexicographic order with repetition, $0\le a\le6$, $0\le b\le10$.
 After subtracting each outer product, discard a residual matrix with a
 negative entry or determinant. Keep the zero residual after the sixth
@@ -1133,7 +1145,7 @@ Thus the test is to solve the simultaneous equations
 \[
  aQ_{11}+bQ_{12}+cQ_{22}=K,\qquad ac=b^2.
 \]
-Indeed, $t=xt_1+yt_2$ gives $(a,b,c)=(x^2,xy,y^2)$, and every nonzero point on $ac=b^2$ over $\mathbb C$ has this form. Theorem~\ref{thm:main} and Corollary~\ref{cor:smallcentralmorita} imply that these equations have a solution for $\mathcal C_*$. The construction in the next section takes place in $\mathcal C_*$ itself and uses the criterion of Theorem~\ref{thm:plain-small-algebra}.
+Indeed, $t=xt_1+yt_2$ gives $(a,b,c)=(x^2,xy,y^2)$, and every nonzero point on $ac=b^2$ over $\mathbb C$ has this form. Theorem~\ref{thm:main} and Corollary~\ref{cor:smallcentralmorita} imply that these equations have a solution for $\mathcal C_*$. The construction in Section~\ref{sec:witness} takes place in $\mathcal C_*$ itself and uses the criterion of Theorem~\ref{thm:plain-small-algebra}.
 
 
 \section{A change of odd generator in the flat connection}\label{sec:second-generator}
