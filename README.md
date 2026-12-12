@@ -4,7 +4,7 @@
 
 *GPT-6.2 Astra assisted with the research and preparation of this manuscript. Complete human verification is pending.*
 
-[Manuscript (PDF)](Morita_Classification.pdf) · [LaTeX source](Morita_Classification.tex) · [Certificates](certificates/) · [Download the complete ZIP](https://github.com/sebastienpalcoux/fib-hecke-a3/archive/refs/heads/main.zip)
+[Manuscript (PDF)](Morita_Classification.pdf) · [LaTeX source](Morita_Classification.tex) · [Certificates](certificates/) · [Download the complete ZIP](https://github.com/sebastienpalcoux/morita-fib-hecke-a3/archive/refs/heads/main.zip)
 
 The positive Fibonacci Hecke category of type A₃ and the exceptional rank-seven subfactor even category are Morita equivalent. Theorem 1.1 identifies seven tensor equivalence classes in their Morita class. Eleven indecomposable semisimple module categories over the Hecke category give rise to these seven duals.
 
